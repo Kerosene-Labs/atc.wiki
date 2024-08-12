@@ -1,7 +1,7 @@
 # Low Level Configuration
 
-Certain low level behaviors within ATC can be configured by passing flags to the JVM.
+Certain low level behaviors within ATC can be configured by passing properties to the JVM through `-D` flags.
 
-
-## `atc.http.allowExceptionsInErrorResponse`
-This flag tells the Central Request Handler to send stack traces in responses when an error occurs, which is useful for debugging purposes.
+| Name                                 | Description                                                               | Allowed Values | Required |
+|--------------------------------------|---------------------------------------------------------------------------|----------------|----------|
+| `atc.http.stackTraceInErrorResponse` | Allow the central request handler to send stack traces in error responses | `true``false`  | No       |
