@@ -4,4 +4,4 @@ Certain low level behaviors within ATC can be configured by passing properties t
 
 | Name                                 | Description                                                               | Allowed Values | Required |
 |--------------------------------------|---------------------------------------------------------------------------|----------------|----------|
-| `atc.http.stackTraceInErrorResponse` | Allow the central request handler to send stack traces in error responses | `true``false`  | No       |
+| `atc.http.stackTraceInErrorResponse` | Allow the central request handler to send stack traces in error responses | `true` `false`  | No       |
